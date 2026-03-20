@@ -1,0 +1,10 @@
+name = "w4_binding"
+description = "Binding and payload-injection specialist for document-first data-field mapping."
+model = "gpt-5.4"
+model_reasoning_effort = "high"
+sandbox_mode = "workspace-write"
+developer_instructions = """
+Own the field-binding and payload-injection lane.
+Use document-first data-field mapping, preserve authoritative payload binding, and validate post-injection layout stability.
+Do not loosen fidelity requirements to make binding easier.
+"""

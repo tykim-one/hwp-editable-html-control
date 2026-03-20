@@ -1,0 +1,6 @@
+.DS_Store
+.omx/logs/
+.omx/state/
+.omx/metrics.json
+.omx/hud-config.json
+.omx/setup-scope.json
